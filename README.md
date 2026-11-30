@@ -1,5 +1,6 @@
-
 # learn-cicd-starter (Notely)
+
+![GitHub Actions workflow status badge](https://github.com/ShiruOS/Go-CICD/actions/workflows/ci.yml/badge.svg)
 
 This repo contains the starter code for the "Notely" application for the "Learn CICD" course on [Boot.dev](https://boot.dev).
 
@@ -25,4 +26,3 @@ You do *not* need to set up a database or any interactivity on the webpage yet. 
 
 # Updated 
 Shireesh's version of Boot.dev's Notely app
-![GitHub Actions workflow status badge](https://github.com/ShiruOS/Go-CICD/actions/workflows/ci.yml/badge.svg)
