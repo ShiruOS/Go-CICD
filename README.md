@@ -25,4 +25,4 @@ You do *not* need to set up a database or any interactivity on the webpage yet. 
 
 # Updated 
 Shireesh's version of Boot.dev's Notely app
-![GitHub Actions workflow status badge](https://github.com/ShiruOS/Go-CICD/blob/addtests/.github/workflows/ci.yml/badge.svg)
+![GitHub Actions workflow status badge](https://github.com/ShiruOS/Go-CICD/actions/workflows/ci.yml/badge.svg)
