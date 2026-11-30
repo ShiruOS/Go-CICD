@@ -21,6 +21,7 @@ jobs:
       - name: Unit Test
         run: go test -cover ./...
 
+
   style:
     name: Style
     runs-on: ubuntu-latest
@@ -42,3 +43,14 @@ jobs:
 
       - name: Linting
         run: staticcheck ./...
+
+
+  security:
+    name: Security
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Install gosec
+        run: go install github.com/securego/gosec/v2/cmd/gosec@latest
+      - name: Running gosec
+        run: gosec ./...
