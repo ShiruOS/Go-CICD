@@ -33,7 +33,7 @@ func respondWithJSON(w http.ResponseWriter, code int, payload interface{}) {
 	w.WriteHeader(code)
 	_, e := w.Write(dat)
 
-	if (e!=nil){
+	if e != nil {
 		fmt.Println(e)
 	}
 }
